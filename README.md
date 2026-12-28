@@ -34,7 +34,7 @@ SupportFlow AI is a customer support inbox prototype with ticket management, wor
 Open Terminal and go to the project folder:
 
 ```bash
-cd ~/Downloads/supportflow-ai-project-updated
+cd ~/Downloads/supportflow-ai-project
 ```
 
 Install dependencies and create your local environment file:
