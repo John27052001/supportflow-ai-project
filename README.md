@@ -238,3 +238,7 @@ docker compose down -v
 docker compose up -d db
 npm run db:migrate
 ```
+
+## Author
+
+**Megha John Babu** · [GitHub](https://github.com/John27052001)
