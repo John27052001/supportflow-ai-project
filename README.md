@@ -1,4 +1,5 @@
 SupportFlow AI
+
 SupportFlow AI is a local customer support inbox prototype. It stores tickets, organizes a support queue, and provides AI-assisted ticket triage and reply suggestions.
 Reply behavior: Marking a ticket resolved changes its status in the app. It does not send an email or message to the customer.
 
